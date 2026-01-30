@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<!-- main root element -->
+<html lang="en">
+    <!-- document metadata parent -->
+    <head>
+        <!-- charset attribute provides details about the character set the file uses, 
+             utf-8 = Unicode 8bit -->
+        <meta charset="utf-8">
+        <!-- required title element -->
+        <title>CS50A Module 3 Instructor Examples</title>
+        <!-- base element defines a root URL to prefix any relative URL links that appear in the page -->
+        <base href="">
+        <!-- style element allows to embed CSS code in its content right in a html file -->
+        <style>
+            body 
+            {
+                background-color:bisque;
+                font-family:sans-serif;
+            }
+        </style>
+        <!-- link element typically used to load an external css file, last css file rules that conflict overrides earlier rules -->
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <!-- sectioning root element -->
+    <body>
+        <!-- content sectioning element: heading level 1 -->
+        <h1>All About HTML</h1>
+
+        <p>Welcome to our site where we talk about HTML.</p>
+        <p>We use HTML and CSS and not so much JavaScript.</p>
+
+        <hr>
+
+        <!-- content sectioning element: heading level 2 -->
+        <h2>What is HTML?</h2>
+
+        <p>
+            Hyper Text 
+            Markup 
+            Language
+            <br>
+
+            <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements">
+                Learn more at MDN
+            </a>
+        </p>
+
+        <h2>Where did HTML come from?</h2>
+
+        <p>Tim Berners-Lee</p>
+
+        <blockquote>
+            The web is more a social creation than a technical one.
+        </blockquote>
+
+        <h2>What are some important facts about HTML?</h2>
+
+        <!-- content sectioning element: heading level 3 -->
+        <h3>What is year HTML was introduced?</h3>
+
+        <p>1989</p>
+
+        <h3>What version is current for HTML?</h3>
+
+        <p>HTML 5 and living standard</p>
+
+        <p>
+            <a href="https://html.spec.whatwg.org/">
+                Learn more at the WHATWG
+            </a>
+        </p>
+
+        <h2>Some More Demonstrations of HTML Elements</h2>
+
+        <h3>Preformatted text with the pre element</h3>
+
+        <p>Hey there
+            I am
+            content inside
+                a paragraph.
+        </p>
+        <pre>Hey there
+            I am
+            content inside
+                a paragraph.
+        </pre>
+
+        <h3>List elements</h3>
+
+        <p>A list is a compound element with a parent and child structure</p>
+
+        <h4>Unordered list</h4>
+
+        <ul>
+            <li>
+                I am the first list item's content
+            </li>
+            <li>
+                Second list item
+            </li>
+        </ul>
+
+        <h4>Ordered list</h4>
+
+        <ol>
+            <li>
+                I am the first list item's content
+            </li>
+            <li>
+                Second list item
+            </li>
+        </ol>
+
+        <h4>Description list</h4>
+        <p>Some folks call these definition lists, but not MDN.</p>
+        <p>DL take two sequential children: DT followed by DD</p>
+        <dl>
+            <dt>CSS</dt>
+            <dd>Cascading Style Sheets</dd>
+
+            <dt>HTML</dt>
+            <dd>HyperText Markup Language</dd>
+        </dl>
+
+        <h3>Inline text semantic elements</h3>
+
+        <h4>a: anchor element</h4>
+
+        <p>Pellentesque <a href="https://www.lipsum.com/">accumsan massa</a> non metus facilisis, ac lacinia sem posuere.</p>
+
+        <h4>em: emphasis (italic by default)</h4>
+
+        <p>Pellentesque accumsan massa non metus facilisis, <em>ac lacinia</em> sem posuere.</p>
+
+        <h4>strong: bold</h4>
+
+        <p>Pellentesque accumsan massa <strong>non metus facilisis,</strong> ac lacinia sem posuere.</p>
+
+        <h4>code: monospaced used for code examples</h4>
+
+        <p>Pellentesque <code>accumsan</code> massa non metus facilisis, ac lacinia sem posuere.</p>
+
+        <h4>small: tiny text</h4>
+
+        <p>Pellentesque accumsan massa non metus facilisis, ac lacinia sem posuere.</p>
+
+        <h4>q: inline quote</h4>
+
+        <p>Pellentesque <q>accumsan massa non metus facilisis,</q> ac lacinia sem posuere.</p>
+
+        <h4>sub: subscript</h4>
+
+        <p>Pellentesque h<sub>2</sub>o accumsan massa non metus facilisis, ac lacinia sem posuere.</p>
+
+        <h4>sup: superscript</h4>
+
+        <p>Pellentesque 2 to the 3rd power is 2<sup>3</sup> accumsan massa non metus facilisis, ac lacinia sem posuere.</p>
+
+        <h3>Image and Multimedia</h3>
+
+        <h4>Image element: img</h4>
+
+        <p>
+            <img src="jaguar.jpg" alt="a jaguar">
+            <br>
+            <a href="https://commons.wikimedia.org/wiki/File:Standing_jaguar.jpg">USFWS</a>, 
+            Public domain, via Wikimedia Commons
+        </p>
+
+        <p>Learn more about jaguars at <a href="https://en.wikipedia.org/wiki/Jaguar">Wikipedia</a>.</p>
+    </body>
+</html>
